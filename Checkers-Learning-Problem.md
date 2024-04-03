@@ -11,6 +11,15 @@ Training experience E: playing pratice games against itself
 3. A **learning mechanism**
 
 ## Target Function
+### Ideal:
 ChooseMove $\[ B \rightarrow M \]$
 
 The target function "ChooseMove" accepts a Board State "B", and among the legal moves from B, it returns the best move "M" to execute.
+
+### Alternative:
+V: $\[ B \rightarrow \mathbb{R} \]$
+
+The target function "V" accepts a Board State "B", and returns a score associated to it. The score is any real number.
+Once we have learned "V", we can select a move this way:
+For each possible move from B, evaluate V with b, which is the Board State resulting from the move. Select the move that will give the highest score V(b).
+
