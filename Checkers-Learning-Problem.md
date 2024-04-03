@@ -38,4 +38,4 @@ The point 4 above leads to a _nonoperation _solution - We can't compute that.
 The V Target function above is an ideal target function.
 We must find an _approximation function_ that will we call $\hat{V}$.
 
-$$\hat{V}(b) = w_{0} + w1x1, +w2x2 + w3x3 + w4x4+ w5x5 + w6x6$$
+$$\hat{V}(b) = w_{0} + w_{1}x1, +w2x2 + w3x3 + w4x4+ w5x5 + w6x6$$
