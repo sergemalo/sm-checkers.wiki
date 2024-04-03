@@ -29,4 +29,8 @@ For each possible move from B, evaluate V with b, which is the Board State resul
 3. if b is a final board state that is a draw, then V(b) = 0
 4. Otherwise, V(b) = V(b'), where b' is the best final board state that can be acheived starting from b and playing optimally until the end.
 
+The point 4 above leads to a _nonoperation _solution - We can't compute that.
 
+# Representation of the Target function
+The V Target function above is an ideal target function.
+We must find an _approximation function_ that will we call $\hat{V}$.
