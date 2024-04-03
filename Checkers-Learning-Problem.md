@@ -23,3 +23,10 @@ The target function "V" accepts a Board State "B", and returns a score associate
 Once we have learned "V", we can select a move this way:
 For each possible move from B, evaluate V with b, which is the Board State resulting from the move. Select the move that will give the highest score V(b).
 
+# Defining V(b)
+1. if b is a final board state that is won, then V(b) = 100
+2. if b is a final board state that is lost, then V(b) = -100
+3. if b is a final board state that is a draw, then V(b) = 0
+4. Otherwise, V(b) = V(b'), where b' is the best final board state that can be acheived starting from b and playing optimally until the end.
+
+
