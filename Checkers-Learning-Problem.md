@@ -1,8 +1,8 @@
 
 # Learning Problem:
-Task T: Playing Checkers
-Performance Measure: P: percente of games won against opponents
-Training experience E: playing pratice games against itself
+* Task T: Playing Checkers
+* Performance Measure: P: percente of games won against opponents
+* Training experience E: playing pratice games against itself
 
 # Design of the learning system
 ### We must choose:
@@ -11,6 +11,9 @@ Training experience E: playing pratice games against itself
 3. A **learning mechanism**
 
 ## Target Function
+The "Target Knowledge" we need to achieve is "At a given Board State, we have to choose the best move amongst the legal moves".
+This can be implemented as a computer program, or more simply as a function (The Target Function)
+
 ### Ideal:
 ChooseMove $\[ B \rightarrow M \]$
 
