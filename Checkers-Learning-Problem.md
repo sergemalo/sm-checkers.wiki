@@ -12,4 +12,5 @@ Training experience E: playing pratice games against itself
 
 ## Target Function
 ChooseMove $\[ B \rightarrow M \]$
+
 The target function "ChooseMove" accepts a Board State "B", and among the legal moves from B, it returns the best move "M" to execute.
