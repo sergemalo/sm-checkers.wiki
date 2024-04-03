@@ -38,4 +38,4 @@ The point 4 above leads to a _nonoperation _solution - We can't compute that.
 The V Target function above is an ideal target function.
 We must find an _approximation function_ that will we call $\hat{V}$.
 
-$$\hat{V}(b)$$
+$$\hat{V}(b) = w$$
