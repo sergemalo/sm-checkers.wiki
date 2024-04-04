@@ -38,4 +38,16 @@ The point 4 above leads to a _nonoperation _solution - We can't compute that.
 The V Target function above is an ideal target function.
 We must find an _approximation function_ that will we call $\hat{V}$.
 
+The following simple representation is suggested:
+
 $$\hat{V}(b) = w_{0} + w_{1}x_{1},  + w_{2}x_{2} + w_{3}x_{3} + w_{4}x_{4} + w_{5}x_{5} + w_{6}x_{6}$$
+
+Where:
+
+* x_{1} is the number of black pieces on the board
+* x_{2} is the number of red pieces on the board
+* x_{3} is the number of black Knights on the board
+* x_{4} is the number of red Knights on the board
+* x_{5} is the number of black pieces threatened on the board
+* x_{6} is the number of red pieces threatened on the board
+* w_{0} to w_{6} are the numerical coefficient (or weights) to be chosen by the learning algorithm. 
