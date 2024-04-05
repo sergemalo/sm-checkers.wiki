@@ -62,3 +62,9 @@ We will use the following estimation:
 
 $$V_{train}(b) \leftarrow \hat{V}(Successor(b)$$
 
+## Adjusting the weights
+We need to adjust the weights such that we minize the square error between the training values and the predicted ones.
+
+One common implementation of this is the **Least Mean Squared** (LMS) training rule.
+
+$$w_{i} \leftarrow w_{i} + n(V_{train}(b) - \hat{V}(b))x_{i}$$
