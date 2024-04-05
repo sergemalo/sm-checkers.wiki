@@ -60,5 +60,5 @@ The sets are easy for "Board States" that are at the end of the game, but scores
 
 We will use the following estimation:
 
-$$V_{train}(b) \lefttarrow \hat{V}(Successor(b)$$
+$$V_{train}(b) \leftarrow \hat{V}(Successor(b)$$
 
