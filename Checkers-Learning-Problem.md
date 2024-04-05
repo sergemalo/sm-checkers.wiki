@@ -51,3 +51,14 @@ Where:
 * x_{5} is the number of black pieces threatened on the board
 * x_{6} is the number of red pieces threatened on the board
 * w_{0} to w_{6} are the numerical coefficient (or weights) to be chosen by the learning algorithm. 
+
+# Approximation function: choosing an algo
+We need a set of _training examples_
+Each training example is a set of a "Board State" and a Score: {b, V_{train](b)}
+
+The sets are easy for "Board States" that are at the end of the game, but scores can be ambiguous for intermediate board states.
+
+We will use the following estimation:
+
+$$V_{train}(b) \lefttarrow \hat{V}(Successor(b)$$
+
